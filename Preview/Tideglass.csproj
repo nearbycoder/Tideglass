@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <WasmBuildNative>false</WasmBuildNative>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/Scripts/Sanctuary.cs" />
+    <Compile Include="../Assets/Scripts/Instruments.cs" />
+    <Compile Include="../Assets/Scripts/Expedition.cs" />
+    <Content Include="../Assets/Resources/*" Exclude="../Assets/Resources/*.meta;../Assets/Resources/*.shader" Link="wwwroot/art/%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../Barlow-License.txt" Link="wwwroot/Barlow-License.txt" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

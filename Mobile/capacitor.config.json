@@ -1,0 +1,8 @@
+{
+  "appId": "com.tideglass.sanctuary",
+  "appName": "Tideglass",
+  "webDir": "www",
+  "ios": { "scrollEnabled": false, "contentInset": "never" },
+  "android": { "allowMixedContent": false },
+  "backgroundColor": "#071d34"
+}

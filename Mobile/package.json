@@ -1,0 +1,13 @@
+{
+  "name": "tideglass-mobile",
+  "private": true,
+  "version": "0.2.0",
+  "dependencies": {
+    "@capacitor/android": "7.6.5",
+    "@capacitor/ios": "7.6.5",
+    "@capacitor/core": "7.6.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.5"
+  }
+}
