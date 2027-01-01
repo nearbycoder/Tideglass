@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tideglass · A pearl diving adventure</title>
+  <meta name="description" content="Dive into Tideglass, a free first-person pearl hunt. Restore nine reefs in 27 dives with a fleet of puffer drones.">
+  <meta property="og:image" content="https://nearbycoder.github.io/Tideglass/media/cover.webp">
+  <link rel="icon" href="media/Crest.png">
+  <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="./"><img src="media/Crest.png" width="54" height="54" alt="">Tideglass</a>
+      <a href="#gardens">Gardens</a>
+      <a href="#downloads">Downloads</a>
+      <a class="nav-play" href="play/">Play now</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Tide<span>glass</span></h1>
+        <p>Race through golden gates, hunt for pearls and bring nine reefs back to life with your fleet of puffer drones.</p>
+        <div class="actions">
+          <a class="launch" href="play/"><i class="triangle"></i>Play in browser</a>
+          <button id="watch"><i class="circle"><i class="triangle"></i></i>Watch trailer</button>
+        </div>
+      </div>
+    </section>
+    <section id="gardens" class="wrap">
+      <div class="intro">
+        <div>
+          <span class="eyebrow">The expedition</span>
+          <h2>Below the surface</h2>
+        </div>
+        <p>Recover 23,250 pearls across 27 dives. Each reef hides a relic that powers up your tidal pulse.</p>
+      </div>
+      <div class="reefs">
+        <article>
+          <img loading="lazy" src="media/shoal.webp" alt="Pearls and golden stars scattered under the ruins">
+          <h3>Sunwake Shoal</h3>
+          <p>Pull eight pearls in a row to trigger Surge. For five seconds your extractor works faster and your catch pays double.</p>
+        </article>
+        <article>
+          <img loading="lazy" src="media/moon.webp" alt="A crescent moon shrine above a purple reef">
+          <h3>Moonveil Ruins</h3>
+          <p>Fit jet fins at the dive station, then dash through three gates before the clock runs out to earn a gold medal.</p>
+        </article>
+        <article>
+          <img loading="lazy" src="media/aurora.webp" alt="The glowing portal of the Aurora Trench">
+          <h3>Aurora Trench</h3>
+          <p>Deploy up to nine puffers for the final five dives. They bank their catch while you search for the last relic.</p>
+        </article>
+      </div>
+    </section>
+    <section id="downloads">
+      <div class="wrap">
+        <span class="eyebrow">Get the game</span>
+        <h2>Downloads</h2>
+        <div class="platforms">
+          <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass-Windows.zip">Windows<small>64-bit · ZIP</small></a>
+          <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass-Mac.zip">macOS<small>Universal · ZIP</small></a>
+          <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass-Linux.zip">Linux<small>64-bit · ZIP</small></a>
+          <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass.apk">Android<small>Debug · APK</small></a>
+          <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass.ipa">iOS<small>Unsigned · IPA</small></a>
+        </div>
+        <p>iOS requires signing before installation. Get the <a href="https://github.com/nearbycoder/Tideglass/releases/latest/download/Tideglass-iOS.zip">Xcode project</a> or <a href="play/">play in your browser</a> with touch controls.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./"><img loading="lazy" src="media/Crest.png" width="44" height="44" alt="">Tideglass</a>
+    <a href="https://github.com/nearbycoder/Tideglass">Source on GitHub ↗</a>
+  </footer>
+  <dialog aria-label="Tideglass trailer">
+    <button aria-label="Close trailer" id="close">×</button>
+    <video controls playsinline preload="none" poster="media/cover.webp" src="media/trailer.mp4" aria-label="Gameplay trailer with instrumental music"></video>
+  </dialog>
+</body>
+</html>

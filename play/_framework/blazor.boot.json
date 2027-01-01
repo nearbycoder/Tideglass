@@ -1,0 +1,26 @@
+{
+  "mainAssemblyName": "Tideglass",
+  "resources": {
+    "hash": "sha256-iCSOyAdIlolwWv27o3oFDAzjggzNShTjXcj9H7dBHgM=",
+    "jsModuleNative": {
+      "dotnet.native.8.0.34.g9fpg5n9ps.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.8.0.34.b1okv3kpp6.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
+    },
+    "wasmNative": {
+      "dotnet.native.wasm": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn/1PBVC2DqWqZYkI="
+    },
+    "assembly": {
+      "System.Collections.wasm": "sha256-3LyToEP1FUJcW4PBhWVJJJ2Z9uF8QP4C7VrCV+2ggoI=",
+      "System.Private.CoreLib.wasm": "sha256-ECz3BSzGoYkmNiiAIWSf0H/itsnWSci+WvqWOgZ9o3w=",
+      "System.Runtime.InteropServices.JavaScript.wasm": "sha256-f2WxjVVBo/d67gjJa/Gx9zaJNsrbo6A4RUq88jA+kfw=",
+      "System.Runtime.wasm": "sha256-0tcLrp17BfXzHbm67NlaOQeqmwyK1TcpbA4XLr/ad+A=",
+      "Tideglass.wasm": "sha256-YEJITM4yQGIc/cWhnwIC0UjFRzbQavMkdjmWXRv2qFM="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant"
+}
